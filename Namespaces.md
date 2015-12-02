@@ -1,4 +1,4 @@
-This page delineates the structure of the `PathwaysEngine` at its highest level, the namespaces & major classes.
+This page delineates the structure of the `PathwaysEngine` at its highest level: the namespaces.
 
 The engine is split into a few sub-namespaces of the main `PathwaysEngine` namespace, each having its own vital function.
 
