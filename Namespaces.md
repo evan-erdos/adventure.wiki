@@ -34,11 +34,12 @@ Handles all statistical combat / event interactions, including all manner of pow
 
 ---
 
+- `PathwaysEngine.Puzzle` : **`namespace`**
+
+Contains all manner of end-effectors and puzzle-mechanic related scripts. Has such classes as `Puzzle`s, their `Piece`s (which, in this engine's somewhat idiosyncratic vocabulary, simply refers to a component / constituent part of a larger puzzle structure), and all manner of other bits which relate to having interactive puzzles in a game.
+
+---
+
 - `PathwaysEngine.Utilities` : **`namespace`**
 
-Deals with Everything else. This class contains things such as user input controls, via the `Control` class, variouscamera scripts, and misfits from other namespaces.
-
-
-## Important Classes ##
-
-heh! This will definitely be written at some point!
+Deals with Everything Else®. This class contains things such as user input controls, via the `Control` class, various camera scripts, and misfits from other namespaces.
